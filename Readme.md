@@ -26,7 +26,6 @@ Python workflow that **automatically detects an object standing out from a smoot
 └── README.md
 
 
+## Author
 
-## License
-
-MIT, see [LICENSE](LICENSE).
+Pablo García García · [GitHub](https://github.com/Blitu82) · [LinkedIn](https://www.linkedin.com/in/garpablo/)
