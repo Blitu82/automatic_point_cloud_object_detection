@@ -25,7 +25,7 @@ Python workflow that **automatically detects an object standing out from a smoot
 ├── requirements.txt                  # dependencies
 └── README.md
 
-
+```
 ## Author
 
 Pablo García García · [GitHub](https://github.com/Blitu82) · [LinkedIn](https://www.linkedin.com/in/garpablo/)
